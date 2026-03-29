@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Tools"
+  short_description: "Extract text and inspect PDFs"
+  default_prompt: "Use $pdf-tools to inspect a PDF, extract text, or explain what parser/tool is needed."

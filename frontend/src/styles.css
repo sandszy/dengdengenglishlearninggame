@@ -1,0 +1,347 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Baloo 2", "Trebuchet MS", "Avenir Next", sans-serif;
+  color: #17324d;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 245, 186, 0.9), transparent 22%),
+    radial-gradient(circle at 88% 10%, rgba(180, 234, 255, 0.95), transparent 24%),
+    linear-gradient(180deg, #8fddff 0%, #eefaff 42%, #fff5d8 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: #17324d;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 245, 186, 0.9), transparent 22%),
+    radial-gradient(circle at 88% 10%, rgba(180, 234, 255, 0.95), transparent 24%),
+    linear-gradient(180deg, #8fddff 0%, #eefaff 42%, #fff5d8 100%);
+}
+
+button,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.mini-car {
+  position: relative;
+  display: block;
+  height: 34px;
+  width: 64px;
+  border-radius: 10px 16px 8px 8px;
+  background: linear-gradient(140deg, #dc2626, #f97316 56%, #fb7185);
+  box-shadow:
+    inset 0 -4px 0 rgba(0, 0, 0, 0.2),
+    0 10px 18px rgba(153, 27, 27, 0.28);
+}
+
+.car-roof {
+  position: absolute;
+  top: -8px;
+  left: 18px;
+  height: 14px;
+  width: 28px;
+  border-radius: 12px 12px 4px 4px;
+  background: linear-gradient(135deg, #991b1b, #ef4444);
+}
+
+.car-window {
+  position: absolute;
+  top: -4px;
+  height: 9px;
+  width: 11px;
+  border-radius: 3px;
+  background: linear-gradient(160deg, #e0f2fe, #bfdbfe);
+}
+
+.car-window-front {
+  left: 32px;
+}
+
+.car-window-back {
+  left: 20px;
+}
+
+.car-light {
+  position: absolute;
+  top: 10px;
+  height: 6px;
+  width: 4px;
+  border-radius: 3px;
+}
+
+.car-light-front {
+  right: -2px;
+  background: #fef08a;
+  box-shadow: 0 0 8px rgba(254, 240, 138, 0.8);
+}
+
+.car-light-back {
+  left: -2px;
+  background: #fb7185;
+}
+
+.car-wheel {
+  position: absolute;
+  bottom: -5px;
+  height: 13px;
+  width: 13px;
+  border-radius: 999px;
+  background: #1e293b;
+  box-shadow: inset 0 0 0 3px #94a3b8;
+}
+
+.car-wheel-front {
+  right: 9px;
+}
+
+.car-wheel-back {
+  left: 9px;
+}
+
+.mini-car-nautilus {
+  border-radius: 10px 16px 8px 8px;
+  background: linear-gradient(140deg, #334155, #64748b 52%, #94a3b8);
+  box-shadow:
+    inset 0 -4px 0 rgba(15, 23, 42, 0.26),
+    0 10px 18px rgba(15, 23, 42, 0.3);
+}
+
+.mini-car-nautilus .car-roof {
+  top: -9px;
+  left: 16px;
+  width: 30px;
+  border-radius: 13px 13px 4px 4px;
+  background: linear-gradient(135deg, #0f172a, #475569);
+}
+
+.mini-car-nautilus .car-window {
+  background: linear-gradient(160deg, #e2e8f0, #bfdbfe);
+}
+
+.mini-car-nautilus .car-light-front {
+  background: #fde68a;
+}
+
+.mini-car-nautilus .car-light-back {
+  background: #fb7185;
+}
+
+.mini-car-model-3 {
+  border-radius: 18px 24px 10px 10px;
+  background: linear-gradient(140deg, #b91c1c, #ef4444 48%, #f97316);
+  box-shadow:
+    inset 0 -4px 0 rgba(127, 29, 29, 0.28),
+    0 10px 18px rgba(153, 27, 27, 0.34);
+}
+
+.mini-car-model-3 .car-roof {
+  top: -10px;
+  left: 20px;
+  width: 24px;
+  border-radius: 16px 16px 5px 5px;
+  background: linear-gradient(150deg, #7f1d1d, #dc2626);
+}
+
+.mini-car-model-3 .car-window {
+  top: -5px;
+  background: linear-gradient(150deg, #f1f5f9, #dbeafe);
+}
+
+.mini-car-model-3 .car-window-front {
+  left: 34px;
+}
+
+.mini-car-model-3 .car-window-back {
+  left: 24px;
+}
+
+.mini-car-model-3 .car-light-front {
+  right: -1px;
+  background: #fef3c7;
+}
+
+.mini-car-model-3 .car-light-back {
+  left: -1px;
+  background: #fda4af;
+}
+
+.route-board {
+  min-width: 960px;
+}
+
+.road-outline {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.92);
+  stroke-width: 20;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.road-center {
+  fill: none;
+  stroke-width: 11;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.road-node {
+  fill: #fff;
+  stroke: rgba(125, 211, 252, 0.55);
+  stroke-width: 6;
+}
+
+.road-node-done {
+  fill: #ecfdf5;
+  stroke: rgba(74, 222, 128, 0.78);
+}
+
+.road-node-current {
+  fill: #fff7ed;
+  stroke: rgba(251, 191, 36, 0.82);
+}
+
+.route-bus {
+  position: absolute;
+  z-index: 3;
+  transition:
+    top 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    left 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.route-mini-car {
+  transform: scale(0.85);
+}
+
+.global-route-bus {
+  pointer-events: none;
+}
+
+.route-label {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #475569;
+  box-shadow: 0 10px 24px rgba(148, 163, 184, 0.12);
+}
+
+.route-finish-badge {
+  display: inline-flex;
+  height: 34px;
+  width: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 18px;
+}
+
+.route-stop-chip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 140px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 9px 12px;
+  box-shadow: 0 12px 26px rgba(148, 163, 184, 0.12);
+}
+
+.route-stop-chip-button {
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.route-stop-chip-helper {
+  min-width: 120px;
+  background: rgba(240, 249, 255, 0.95);
+}
+
+.route-stop-chip-done {
+  background: rgba(236, 253, 245, 0.96);
+}
+
+.route-stop-chip-current {
+  background: rgba(255, 247, 237, 0.96);
+}
+
+.route-stop-index {
+  display: inline-flex;
+  height: 34px;
+  width: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: white;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 900;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.8);
+}
+
+.route-stop-index-current {
+  background: #38bdf8;
+  color: white;
+}
+
+.route-stop-index-done {
+  background: #4ade80;
+  color: white;
+}
+
+.route-stop-kicker {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.route-stop-name {
+  margin: 4px 0 0;
+  font-size: 16px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.route-lane-tag {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.route-lane-letter {
+  margin-top: 2px;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #0f172a;
+}
